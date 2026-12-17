@@ -1,0 +1,10 @@
+[
+  "tests/test_analytics.py::test_api_endpoints",
+  "tests/test_analytics.py::test_audience_and_timing_metrics",
+  "tests/test_analytics.py::test_data_quality_and_query_records",
+  "tests/test_analytics.py::test_experiment_metrics_and_sql_validation",
+  "tests/test_analytics.py::test_validate_and_prepare_drops_unnamed_and_adds_frequency_group",
+  "tests/test_analytics.py::test_validate_rejects_invalid_group",
+  "tests/test_analytics.py::test_validate_rejects_invalid_hour",
+  "tests/test_analytics.py::test_validate_rejects_missing_columns"
+]
